@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Smythe&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Smythe", system-ui;
+}
+
+html,
+body {
+    width: 100vw;
+    height: auto;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#container {
+    width: auto;
+    height: auto;
+    background-color: gray;
+    display: flex;
+    flex-direction: column;
+
+}
+
+#header {
+    width: 600px;
+    height: 167px;
+    background-image: url("./images/burger.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+#header div {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    padding-left: 40px;
+}
+
+#header-small {
+    font-size: 22px;
+}
+
+#header-big {
+    font-size: 39px;
+}
+
+.item {
+    width: 508px;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    border-bottom: 1px solid lightgray;
+}
+
+.first-half {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.emoji {
+    width: 70px;
+    height: 89px;
+    font-size: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.item-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: space-between;
+    gap: 5px;
+}
+
+.item-name {
+    font-size: 28;
+}
+
+.item-ingredients {
+    font-size: 16px;
+}
+
+.item-price {
+    font-size: 20px;
+}
+
+.add-item {
+    border-radius: 50%;
+    border: 2px solid lightgrey;
+    width: 40px;
+    height: 40px;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cart-header {
+    font-size: 28px;
+    margin: 25px;
+}
+
+#order-line {
+    width: 508px;
+    margin: 10px;
+}
+
+.order-info {
+    width: 508px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: scroll;
+}
+
+.ordered-item {
+    font-size: 28px;
+    height: 40px;
+}
+
+.item-price {
+    font-size: 20px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+
+#total-price {
+    width: 508px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#complete-order {
+    font-size: 16px;
+    color: white;
+    width: 508px;
+    background-color: #16DB99;
+    padding: 15px;
+    border: none;
+    margin-top: 40px;
+}
+
+#complete-order:hover {
+    background-color: #15c389;
+    cursor: pointer;
+}
+
+#complete-order:active {
+    scale: 1.01;
+}
+
+#box {
+    display: flex;
+    align-items: center;
+}
+
+#modal {
+    position: absolute;
+    width: 524px;
+    height: 542px;
+    margin: 0 auto;
+    z-index: 2;
+    -webkit-box-shadow: -3px 4px 18px 8px #A3A3A3;
+    box-shadow: -3px 4px 18px 8px #A3A3A3;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#modal h2 {
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+#inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+input {
+    width: 476px;
+    height: 71px;
+    font-size: 20px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 10px;
+}
+
+#thanks {
+    margin-top: 90px;
+    color: #065F46;
+    font-size: 32px;
+}
